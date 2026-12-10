@@ -8,7 +8,7 @@ include:
   - /.gitlab/promote.yaml
 
 variables:
-  DD_PKG_IMAGE: registry.ddbuild.io/agent-delivery/dd-pkg:v0.10.0
+  DD_PKG_IMAGE: registry.ddbuild.io/agent-delivery/dd-pkg:v159349830-5b76aaad@sha256:8dbe9f8d9f386651bd6d29d0a0c56026ccdefccc42194109e711ae68d3ab00b5
   CI_IMAGE_LINUX: v152304741-28872584
   CI_IMAGE_GITLAB_AGENT_DEPLOY: v152304741-28872584
   DESTINATION_DEB: datadog-signing-keys.deb
